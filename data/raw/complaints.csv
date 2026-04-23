@@ -1,0 +1,41 @@
+complaint_id,complaint_text,category,date
+1,"My credit card was charged twice for the same transaction and I have been waiting for a refund for over 3 weeks. This is completely unacceptable!",billing,2024-01-05
+2,"The mobile app keeps crashing every time I try to login. I cannot access my account at all. Very frustrating experience.",technical,2024-01-06
+3,"I ordered a product 2 weeks ago and it still hasn't arrived. The tracking number shows no updates. Terrible shipping service.",shipping,2024-01-07
+4,"Customer service kept me on hold for 45 minutes and then disconnected. I had to call back and wait again. Horrible experience.",customer_service,2024-01-08
+5,"The product I received is completely different from what was shown on the website. Wrong color and wrong size.",product_quality,2024-01-09
+6,"I was promised a discount code that never arrived in my email. I tried contacting support but got no response.",billing,2024-01-10
+7,"The website is extremely slow and kept timing out when I was trying to checkout. Lost my entire cart.",technical,2024-01-11
+8,"Delivery was damaged and the packaging was broken. The item inside is scratched and dented.",shipping,2024-01-12
+9,"The representative was rude and unhelpful. They refused to escalate my issue to a manager.",customer_service,2024-01-13
+10,"This product stopped working after just 2 days of use. Very poor quality for the price I paid.",product_quality,2024-01-14
+11,"My subscription was renewed without notice and I was charged unexpectedly. I want a full refund immediately.",billing,2024-01-15
+12,"Password reset emails are not being delivered. I have been locked out of my account for 3 days.",technical,2024-01-16
+13,"The wrong item was shipped to me. I ordered a blue shirt size M but received a red shirt size XL.",shipping,2024-01-17
+14,"I have called 5 times and nobody can resolve my issue. Each agent gives me different information.",customer_service,2024-01-18
+15,"The battery life on this device is terrible. It drains completely in 2 hours despite claims of 8 hour battery.",product_quality,2024-01-19
+16,"I was overcharged by $50 and my bank statement shows the incorrect amount was debited.",billing,2024-01-20
+17,"The checkout page shows an error every time I enter my payment details. Cannot complete purchase.",technical,2024-01-21
+18,"My package was marked as delivered but was never received. Possibly stolen or misdelivered.",shipping,2024-01-22
+19,"Agent was very helpful but the resolution took 2 weeks which is way too long for a simple issue.",customer_service,2024-01-23
+20,"Product description was misleading. Features listed on website are not present in the actual product.",product_quality,2024-01-24
+21,"Happy with the product quality but shipping was delayed by 5 days with no communication.",shipping,2024-01-25
+22,"The refund was processed but I only received partial amount. Missing $30 from my original payment.",billing,2024-01-26
+23,"App crashes on iOS 17. Please fix this bug urgently as many customers are affected.",technical,2024-01-27
+24,"Excellent customer service! The agent resolved my issue within minutes. Very satisfied.",customer_service,2024-01-28
+25,"Product arrived on time but the instruction manual is missing from the package.",product_quality,2024-01-29
+26,"I never authorized this transaction. Someone used my account fraudulently and I need immediate help.",billing,2024-01-30
+27,"The search functionality on your website is broken. Cannot find products by category.",technical,2024-01-31
+28,"Express shipping was charged but item arrived via standard shipping 5 days late.",shipping,2024-02-01
+29,"Wait time is too long. Spent 1 hour on chat support with no resolution. Very disappointed.",customer_service,2024-02-02
+30,"Zipper broke after first use. This is clearly a manufacturing defect. I want a replacement.",product_quality,2024-02-03
+31,"I have been billed for a cancelled subscription for 3 consecutive months. Please stop charging me.",billing,2024-02-04
+32,"Two-factor authentication is not working. OTP is not being received on my registered phone.",technical,2024-02-05
+33,"Package was left in the rain and all the contents are wet and damaged. Completely ruined.",shipping,2024-02-06
+34,"The agent promised a callback within 24 hours but it has been 3 days with no follow-up.",customer_service,2024-02-07
+35,"Screen has dead pixels from day one. This is clearly a defective unit fresh out of the box.",product_quality,2024-02-08
+36,"My loyalty points were deducted without any purchase. I lost 5000 points mysteriously.",billing,2024-02-09
+37,"The desktop application is incompatible with Windows 11. Cannot install at all.",technical,2024-02-10
+38,"Received only half of my order. The other items are missing. Order packing was incorrect.",shipping,2024-02-11
+39,"Agent was dismissive and made me feel like my problem was not important. Unprofessional behavior.",customer_service,2024-02-12
+40,"Paint is peeling off after just one month of normal use. Very poor material quality.",product_quality,2024-02-13

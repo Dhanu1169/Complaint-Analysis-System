@@ -1,0 +1,41 @@
+=================================================================
+       CUSTOMER COMPLAINT ANALYSIS — SUMMARY REPORT
+=================================================================
+Generated : 2026-04-22 11:25:38
+Total Complaints Analyzed : 40
+
+─────────────────────────────────────────────────────────────────
+ISSUE CATEGORY BREAKDOWN
+─────────────────────────────────────────────────────────────────
+  billing                      8 complaints  (20.0%)
+  technical                    8 complaints  (20.0%)
+  shipping                     8 complaints  (20.0%)
+  customer_service             8 complaints  (20.0%)
+  product_quality              8 complaints  (20.0%)
+
+─────────────────────────────────────────────────────────────────
+OVERALL SENTIMENT DISTRIBUTION
+─────────────────────────────────────────────────────────────────
+  Negative          26  (65.0%)
+  Positive           9  (22.5%)
+  Neutral            5  (12.5%)
+
+─────────────────────────────────────────────────────────────────
+MODEL PERFORMANCE
+─────────────────────────────────────────────────────────────────
+  Logistic Regression    Test=0.6250  CV=0.4524 ± 0.2223
+  Naive Bayes            Test=0.7500  CV=0.4905 ± 0.1457 ◄ BEST
+  Linear SVM             Test=0.6250  CV=0.5810 ± 0.1836
+
+─────────────────────────────────────────────────────────────────
+TOP KEYWORDS PER CATEGORY
+─────────────────────────────────────────────────────────────────
+  billing                   → refund, subscription, points, charged, transaction
+  technical                 → website, account, app, checkout, time
+  shipping                  → shipping, received, item, package, days
+  customer_service          → agent, issue, minutes, customer service, service
+  product_quality           → product, use, clearly, quality, poor
+
+=================================================================
+END OF REPORT
+=================================================================
